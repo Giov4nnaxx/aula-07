@@ -1,0 +1,52 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  background-color: var(--bg-card);
+  padding: 2.5rem;
+  border-radius: 0.75rem;
+  width: 100%;
+  max-width: 25rem;
+  border: 0.0625rem solid var(--gray-700);
+  box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.4);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-default);
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.divider {
+  height: 0.0625rem;
+  background-color: var(--gray-700);
+}
+
+.formRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.forgotPassword {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  text-align: right;
+  transition: color 0.2s;
+}
+
+.forgotPassword:hover {
+  color: var(--primary);
+}
